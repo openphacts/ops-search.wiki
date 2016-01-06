@@ -146,7 +146,7 @@ WHERE {
 * http://bio2rdf.org/drugbank_vocabulary:induction-strength
 * http://bio2rdf.org/drugbank_vocabulary:inhibition-strength
  
-## Properties of drugbank:Target
+## Properties of drugbank:Enzyme
 
 ```sparql
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
