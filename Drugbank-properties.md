@@ -146,3 +146,60 @@ WHERE {
 * http://bio2rdf.org/drugbank_vocabulary:induction-strength
 * http://bio2rdf.org/drugbank_vocabulary:inhibition-strength
  
+## Properties of drugbank:Target
+
+```sparql
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX drugbank: <http://bio2rdf.org/drugbank_vocabulary:>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX obohash: <http://purl.obolibrary.org/obo#>
+PREFIX cheminf: <http://semanticscience.org/resource/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX uniprot: <http://purl.uniprot.org/core/>
+PREFIX oboslash: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+SELECT DISTINCT ?property
+WHERE {
+ GRAPH <http://www.openphacts.org/bio2rdf/drugbank> {
+   ?id a drugbank:Enzyme ;
+       ?property ?anything .
+ }
+}
+```
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/2000/01/rdf-schema#label
+* http://rdfs.org/ns/void#inDataset
+* http://purl.org/dc/terms/identifier
+* http://purl.org/dc/terms/title
+* http://bio2rdf.org/bio2rdf_vocabulary:identifier
+* http://bio2rdf.org/bio2rdf_vocabulary:namespace
+* http://bio2rdf.org/bio2rdf_vocabulary:uri
+* http://bio2rdf.org/bio2rdf_vocabulary:x-identifiers.org
+* http://bio2rdf.org/drugbank_vocabulary:cellular-location
+* http://bio2rdf.org/drugbank_vocabulary:gene-name
+* http://bio2rdf.org/drugbank_vocabulary:general-function
+* http://bio2rdf.org/drugbank_vocabulary:go-function
+* http://bio2rdf.org/drugbank_vocabulary:go-process
+* http://bio2rdf.org/drugbank_vocabulary:id
+* http://bio2rdf.org/drugbank_vocabulary:induction-strength
+* http://bio2rdf.org/drugbank_vocabulary:inhibition-strength
+* http://bio2rdf.org/drugbank_vocabulary:locus
+* http://bio2rdf.org/drugbank_vocabulary:molecular-weight
+* http://bio2rdf.org/drugbank_vocabulary:name
+* http://bio2rdf.org/drugbank_vocabulary:organism
+* http://bio2rdf.org/drugbank_vocabulary:specific-function
+* http://bio2rdf.org/drugbank_vocabulary:synonym
+* http://bio2rdf.org/drugbank_vocabulary:theoretical-pi
+* http://bio2rdf.org/drugbank_vocabulary:transmembrane-regions
+* http://bio2rdf.org/drugbank_vocabulary:x-genatlas
+* http://bio2rdf.org/drugbank_vocabulary:x-genbank
+* http://bio2rdf.org/drugbank_vocabulary:x-genecards
+* http://bio2rdf.org/drugbank_vocabulary:x-gi
+* http://bio2rdf.org/drugbank_vocabulary:x-hgnc
+* http://bio2rdf.org/drugbank_vocabulary:x-pfam
+* http://bio2rdf.org/drugbank_vocabulary:x-taxonomy
+* http://bio2rdf.org/drugbank_vocabulary:x-uniprot
+* http://bio2rdf.org/drugbank_vocabulary:go-component
